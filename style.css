@@ -1,0 +1,70 @@
+
+body {
+    background-image: url("aya.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: steelblue;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px lightblue;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 220px;
+    padding: 13px;
+    border: 2px solid steelblue;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 16px;
+    box-shadow: 0 4px 10px lightblue;
+}
+
+input:focus {
+    border-color: darkblue;
+}
+
+button {
+    padding: 13px 22px;
+    background-color: steelblue;
+    color: white;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.movie {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 15px;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid steelblue;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px lightblue;
+}
+
+/* For tablet */
+@media (max-width: 768px) {
+    input {
+        width: 45%;
+    }
+}
+
+/* For mobile */
+@media (max-width: 480px) {
+    input, button {
+        width: 90%;
+    }
+
+    .movie {
+        flex-direction: column;
+    }
+}
